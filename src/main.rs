@@ -30,8 +30,6 @@ fn main() -> Result<()> {
             "-f", audio_path.to_str().unwrap(),
             "-l", "fr",
             "--output-txt",
-            "--print-progress", "false",
-            "--print-realtime", "false",
         ])
         .status()?;
 
