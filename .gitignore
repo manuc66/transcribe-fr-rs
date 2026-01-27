@@ -1,0 +1,4 @@
+target/
+bin/
+models/whisper-large-v3-french.bin
+audio/
